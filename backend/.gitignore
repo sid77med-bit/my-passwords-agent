@@ -1,0 +1,5 @@
+.venv/
+passwords.json
+**/passwords.json
+__pycache__/
+.env
